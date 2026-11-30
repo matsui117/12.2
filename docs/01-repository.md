@@ -4,6 +4,8 @@
 
 > **この章の目標**　チームで使うリポジトリを作り、所有者、公開範囲、初期ファイルを確認できるようになる。
 
+PC上のフォルダーから始める場合は、[VSCodeからのリポジトリ作成と公開](supplement/vscode-publish.md)を参照してください。
+
 ## 1-1. 新規作成画面を開く
 
 GitHubにログインし、右上の **+ → New repository** を選びます。直接開く場合は [New repository](https://github.com/new) にアクセスします。
@@ -38,7 +40,7 @@ GitHubにログインし、右上の **+ → New repository** を選びます。
 - 画面上部に `所有者/team-practice` と **Private** が表示されている。
 - ブランチの一覧で既定のブランチ（この教材では `main`）を選べる。
 - ファイル一覧に `README.md` が表示され、下に本文が表示されている。追加を選んだ場合は `.gitignore` や `LICENSE` も確認する。
-- 緑色の **Code** メニューからclone用のURLを確認できる。
+- 緑色の **Code** メニューからclone用のURLを確認できる。[VSCodeでcloneする手順](supplement/vscode.md#リポジトリをcloneする)
 
 [既存教材のリポジトリ作成手順](https://github.com/study-team-117/Github-study/blob/main/docs/01-basic.md#1-2-githubでリポジトリを作成する)
 
