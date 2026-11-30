@@ -35,6 +35,7 @@ GitHubにログインし、右上の **+ → New repository** を選びます。
 
 | 項目 | 役割 | 今回の選択 |
 |---|---|---|
+| **Start with a template** | テンプレートから、あらかじめ用意されたファイルやフォルダー構成を引き継いで作成します。 | **No template** を選びます。 |
 | **Add README** | `README.md` にプロジェクトの目的や使い方を書きます。 | **On** にします。最初のコミットが作成され、すぐにcloneできます。 |
 | **Add .gitignore** | Gitでまだ追跡していないファイルのうち、管理対象から外すものを指定します。 | READMEだけの練習では **No .gitignore** を選びます。開発する言語が決まっていれば、対応するテンプレート（例：Python）を選べます。 |
 | **Add license** | コードの利用・改変・再配布に関する条件を示します。 | **No license** を選びます。公開する成果物では、授業やチームの方針を確認してから決めます。 |
@@ -49,6 +50,8 @@ GitHubにログインし、右上の **+ → New repository** を選びます。
 - ブランチの一覧で既定のブランチ（この教材では `main`）を選べる。
 - ファイル一覧に `README.md` が表示され、下に本文が表示されている。追加を選んだ場合は `.gitignore` や `LICENSE` も確認する。
 - 緑色の **Code** メニューからclone用のURLを確認できる。[VSCodeでcloneする手順](supplement/vscode.md#リポジトリをcloneする)
+
+<a href="../images/screenshots/01-repository-created.png"><img src="../images/screenshots/01-repository-created.png" alt="作成後のteam-practiceのCodeタブで、Private、main、README.md、Codeボタンを赤枠で示した画面" width="520"></a>
 
 [既存教材のリポジトリ作成手順](https://github.com/study-team-117/Github-study/blob/main/docs/01-basic.md#1-2-githubでリポジトリを作成する)
 
