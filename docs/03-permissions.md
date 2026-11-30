@@ -1,6 +1,6 @@
 # 03 権限の設定
 
-[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](README.md#目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)
+[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)
 
 > **この章の目標**　リポジトリの所有者と共同作業者ができる操作を確認し、チームの作業ルールを決める。
 
@@ -39,4 +39,6 @@ Organization（組織）では、個人またはチームにリポジトリの�
 
 この練習では上記をチームの約束として運用します。GitHub上で必須にできる環境では、管理者が **Settings → Rules → Rulesets** または **Settings → Branches** で `main` を対象にし、PR経由の変更と承認1件を必須にできます。ブランチ保護の利用可否は、公開範囲やGitHubのプランに依存します。
 
-[Organizationの役割](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization) ｜ [保護されたブランチ](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) ｜ [次へ →](04-reviewer.md)
+[Organizationの役割](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization) ｜ [保護されたブランチ](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
+
+[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)

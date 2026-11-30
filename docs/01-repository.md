@@ -1,6 +1,6 @@
 # 01 リポジトリの作成
 
-[目次に戻る](README.md#目次) ｜ [02 Collaboratorの設定 →](02-collaborator.md)
+[目次に戻る](../README.md#補足資料の目次) ｜ [02 Collaboratorの設定 →](02-collaborator.md)
 
 > **この章の目標**　チームで使うリポジトリを作り、所有者、公開範囲、初期ファイルを確認できるようになる。
 
@@ -40,4 +40,6 @@ GitHubにログインし、右上の **+ → New repository** を選びます。
 - ファイル一覧に `README.md` が表示され、下に本文が表示されている。追加を選んだ場合は `.gitignore` や `LICENSE` も確認する。
 - 緑色の **Code** メニューからclone用のURLを確認できる。
 
-[既存教材のリポジトリ作成手順](https://github.com/study-team-117/Github-study/blob/main/docs/01-basic.md#1-2-githubでリポジトリを作成する) ｜ [次へ →](02-collaborator.md)
+[既存教材のリポジトリ作成手順](https://github.com/study-team-117/Github-study/blob/main/docs/01-basic.md#1-2-githubでリポジトリを作成する)
+
+[目次に戻る](../README.md#補足資料の目次) ｜ [02 Collaboratorの設定 →](02-collaborator.md)
