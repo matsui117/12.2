@@ -10,20 +10,14 @@
 
 ## 4-2. PRを作ってレビューを依頼する
 
-1. 招待されたメンバーは **Code** メニューからURLを取得してcloneします。すでにclone済みなら、`git status` で作業中の変更がないことを確認し、`main` に切り替えて `git pull --ff-only` で更新します。
-2. リポジトリのフォルダで `git switch -c docs/add-team-note` を実行し、`team-note.md` を作成します。「# チーム開発メモ」と、03章で決めたルールを1つ書きます。
-3. 次のコマンドを1行ずつ実行します。
-
-   ```bash
-   git add team-note.md
-   git diff --staged
-   git commit -m "Add team development note"
-   git push -u origin docs/add-team-note
-   ```
-
+1. 招待されたメンバーはGitHubでリポジトリを開き、**Code** タブで `main` を選びます。
+2. ブランチのメニューに `docs/add-team-note` と入力し、`main` から作業ブランチを作成します。
+3. 作業ブランチを選んだ状態で **Add file → Create new file** を開き、`team-note.md` を作ります。「# チーム開発メモ」と、03章で決めたルールを1つ書きます。**Commit changes...** から作業ブランチにコミットします。
 4. GitHubで **Compare & pull request** を押します。表示されない場合は **Pull requests → New pull request** を選びます。取り込み先の **base** を `main`、変更元の **compare** を `docs/add-team-note` にします。
 5. タイトルと説明に変更内容、確認したことを書き、**Create pull request** を押します。
 6. PR画面の **Reviewers** の歯車を押し、作成者以外のメンバーを選びます。選んだ名前が **Reviewers** に表示されたら、その人にPRのURLを共有します。
+
+[VSCodeでブランチを作成する手順](supplement/vscode.md#ブランチを作成切り替える) ｜ [VSCodeで編集する手順](supplement/vscode.md#ファイルを編集する) ｜ [VSCodeでコミット・pushする手順](supplement/vscode.md#コミットpushpull)
 
 候補が出ない場合は、相手が招待を承認したか、対象リポジトリでレビューできる権限があるか、PRを操作しているアカウントが正しいかを確認します。
 
@@ -39,7 +33,7 @@
 | **Approve** | 内容を確認し、取り込んでよいと伝える |
 | **Request changes** | 取り込む前に直してほしい点を伝える |
 
-修正が必要な場合、PRを作った人は同じ作業ブランチで修正し、commitしてpushします。既存のPRが更新されるので、コメントに対応内容を返信し、もう一度確認を依頼します。
+修正が必要な場合、PRを作った人は同じ作業ブランチでファイルを編集し、コミットします。既存のPRが更新されるので、コメントに対応内容を返信し、もう一度確認を依頼します。
 
 ## 4-4. マージして結果を確認する
 
@@ -47,13 +41,8 @@
 
 - PRが **Merged** になり、**Conversation** にレビューが残っていることを確認します。
 - リポジトリの **Code** タブで `main` を選び、`team-note.md` を開きます。
-- 各自のPCで、作業中の変更がないことを確認してからローカルの `main` を更新します。
 
-```bash
-git status
-git switch main
-git pull --ff-only
-```
+PCで作業しているメンバーは、[VSCodeでローカルの `main` を更新する手順](supplement/vscode.md#コミットpushpull)を参照してください。
 
 [既存教材のチーム開発の基本](https://github.com/study-team-117/Github-study/blob/main/docs/03-team.md)
 
