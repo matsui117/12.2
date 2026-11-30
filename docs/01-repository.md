@@ -51,6 +51,8 @@ GitHubにログインし、右上の **+ → New repository** を選びます。
 - ファイル一覧に `README.md` が表示され、下に本文が表示されている。追加を選んだ場合は `.gitignore` や `LICENSE` も確認する。
 - 緑色の **Code** メニューからclone用のURLを確認できる。[VSCodeでcloneする手順](supplement/vscode.md#リポジトリをcloneする)
 
+<a href="../images/screenshots/01-repository-created.png"><img src="../images/screenshots/01-repository-created.png" alt="作成後のteam-practiceのCodeタブで、Private、main、README.md、Codeボタンを赤枠で示した画面" width="520"></a>
+
 [既存教材のリポジトリ作成手順](https://github.com/study-team-117/Github-study/blob/main/docs/01-basic.md#1-2-githubでリポジトリを作成する)
 
 [目次に戻る](../README.md#補足資料の目次) ｜ [02 Collaboratorの設定 →](02-collaborator.md)
