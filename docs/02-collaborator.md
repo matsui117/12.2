@@ -1,6 +1,6 @@
 # 02 Collaboratorの設定
 
-[← 01 リポジトリの作成](01-repository.md) ｜ [目次に戻る](README.md#目次) ｜ [03 権限の設定 →](03-permissions.md)
+[← 01 リポジトリの作成](01-repository.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [03 権限の設定 →](03-permissions.md)
 
 > **この章の目標**　メンバーを招待し、相手が招待を承認してリポジトリにアクセスできることを確認する。
 
@@ -33,4 +33,6 @@
 | Privateリポジトリが404になる | アカウント、招待の承認状況、リポジトリのURLを確認します。 |
 | メンバーがチームを離れた | 所有者がアクセス一覧から対象ユーザーを確認し、必要に応じて **Remove** で権限を外します。 |
 
-[GitHub Docsの招待手順](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository) ｜ [次へ →](03-permissions.md)
+[GitHub Docsの招待手順](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)
+
+[← 01 リポジトリの作成](01-repository.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [03 権限の設定 →](03-permissions.md)

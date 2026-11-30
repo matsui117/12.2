@@ -1,6 +1,6 @@
 # 04 Reviewerの設定
 
-[← 03 権限の設定](03-permissions.md) ｜ [目次に戻る](README.md#目次)
+[← 03 権限の設定](03-permissions.md) ｜ [目次に戻る](../README.md#補足資料の目次)
 
 > **この章の目標**　Pull Request（PR）でレビューを依頼し、確認・修正を経て変更を `main` に取り込む。
 
@@ -55,4 +55,6 @@ git switch main
 git pull --ff-only
 ```
 
-[既存教材のチーム開発の基本](https://github.com/study-team-117/Github-study/blob/main/docs/03-team.md) ｜ [目次に戻る](README.md#目次)
+[既存教材のチーム開発の基本](https://github.com/study-team-117/Github-study/blob/main/docs/03-team.md)
+
+[← 03 権限の設定](03-permissions.md) ｜ [目次に戻る](../README.md#補足資料の目次)
