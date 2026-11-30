@@ -21,6 +21,10 @@
 
 ## 当日の演習
 
+プログラミングの穴埋め問題を題材に、作業ブランチの作成からレビュー、コンフリクトの解消までを体験します。
+
+[当日の演習の進め方（GitHubのブラウザ画面・VSCode）](docs/exercise-workflow.md)
+
 ## 参考資料
 
 - [GitHub-study](https://github.com/study-team-117/Github-study)
