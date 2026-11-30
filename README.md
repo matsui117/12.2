@@ -24,19 +24,7 @@
 
 ## 操作方法の対応表
 
-チームの設定とPRの操作はGitHubのブラウザ画面で行います。ブランチ操作、編集、変更の反映、コンフリクト解消は、作業しやすい方法を選べます。VSCodeの拡張機能は不要です。
-
-| 操作 | GitHubのブラウザ画面 | VSCodeの標準機能 |
-|---|---|---|
-| リポジトリの作成 | [作成手順（基本）](docs/01-repository.md) | [作成と公開（独立した補足資料）](docs/supplement/vscode-publish.md) |
-| Collaboratorの招待・承認 | [招待と承認](docs/02-collaborator.md) | GitHubをブラウザで開く |
-| 権限設定 | [権限の確認と設定](docs/03-permissions.md) | GitHubをブラウザで開く |
-| ブランチの作成・切り替え | [ブランチの操作](docs/exercise-workflow.md#1-作業ブランチを作成する) | [ブランチの操作](docs/supplement/vscode.md#ブランチを作成切り替える) |
-| コードの編集 | [ファイルの編集](docs/exercise-workflow.md#2-ファイルを編集する) | [ファイルの編集](docs/supplement/vscode.md#ファイルを編集する) |
-| 変更のコミット・反映 | [GitHub上でコミット](docs/exercise-workflow.md#3-変更をコミットして反映する) | [コミットとpush](docs/supplement/vscode.md#コミットpushpull) |
-| PRの作成・Reviewerの設定 | [PR作成とレビュー依頼](docs/04-reviewer.md#4-2-prを作ってレビューを依頼する) | GitHubをブラウザで開く |
-| レビュー・マージ | [レビュー](docs/04-reviewer.md#4-3-レビューを送信する)・[マージ](docs/04-reviewer.md#4-4-マージして結果を確認する) | GitHubをブラウザで開く |
-| コンフリクトの解消 | [PR画面での解消](docs/exercise-workflow.md#6-コンフリクトを解消する) | [マージエディターでの解消](docs/supplement/vscode.md#コンフリクトを解消する) |
+チームの設定とPRの操作はGitHubのブラウザ画面で行います。ブランチ操作、編集、変更の反映、コンフリクト解消は、作業しやすい方法を選べるのでやりやすい方でやってください。VSCodeの拡張機能は不要です。
 
 ## 当日の演習
 
