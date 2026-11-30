@@ -19,8 +19,6 @@
 | 03 | [権限の設定](docs/03-permissions.md) | 所有者と共同作業者の権限、`main` に取り込むルール |
 | 04 | [Reviewerの設定](docs/04-reviewer.md) | PRの作成、レビュー依頼、修正、マージ |
 
-[補足教材の進め方](docs/README.md#練習の進め方)
-
 ## 当日の演習
 
 ## 参考資料
