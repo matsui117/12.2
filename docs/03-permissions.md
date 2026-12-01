@@ -31,6 +31,8 @@ Organization（組織）では、個人またはチームにリポジトリの�
 
 共同開発で作業ブランチをpushする人には通常 **Write** が必要です。Organizationで練習する場合は、管理できる人が **Settings → Collaborators and teams** などのアクセス管理画面で役割を確認します。チーム経由でも権限が付くため、表示されるアクセス元も確認します。
 
+Organizationの作成、メンバーの招待、Teamへの権限の割り当ては、[補足資料：Organizationの作成と管理](supplement/organization.md)を参照してください。
+
 ## 3-3. mainに取り込むルールを決める
 
 1. 各自が作業ブランチで変更を作り、`main` に取り込むときはPRを使います。

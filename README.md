@@ -21,6 +21,7 @@
 
 - [補足資料：VSCodeでの操作方法](docs/supplement/vscode.md)
 - [補足資料：VSCodeからのリポジトリ作成と公開](docs/supplement/vscode-publish.md)
+- [補足資料：Organizationの作成と管理](docs/supplement/organization.md)
 
 ## 操作方法の対応表
 
