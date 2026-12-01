@@ -66,6 +66,15 @@
 
 解消のために差分が変わった場合は、担当者に再レビューを依頼します。レビューと確認が完了したら、チームで決めた担当者が [04章の手順](04-reviewer.md#4-4-マージして結果を確認する) に沿ってPRをマージします。
 
+## 7. Issuesで作業を管理する
+
+1. チームのリポジトリで **Issues → New issue** を開き、作業内容が分かるタイトルと説明を書いてIssueを作成します。
+2. Issueの右側にある **Assignees** で担当者を設定します。着手やレビュー待ちなどの進捗は、Issueのコメントで共有します。
+3. Issueの右側にある **Development** で **Create a branch** を選びます。作業するリポジトリとブランチ名を確認し、最新の `main` を起点にブランチを作成します。Issueを開くと紐付いたブランチを確認できます。
+4. 作業ブランチから `main` 宛てのPRを作成し、PRの説明に `Closes #番号` と記載します。たとえば同じリポジトリのIssue #12なら `Closes #12` と書きます。既定ブランチの `main` へPRがマージされると、そのIssueが自動で閉じます。
+
+[GitHub-study 06 GitHubの便利な機能](https://github.com/study-team-117/Github-study/blob/main/docs/06-features.md)
+
 ## 参考資料
 
 - [既存教材のトラブルシューティング](https://github.com/study-team-117/Github-study/blob/main/docs/04-troubleshooting.md)
