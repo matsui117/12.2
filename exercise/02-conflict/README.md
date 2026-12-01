@@ -2,7 +2,7 @@
 
 [演習の目次に戻る](../README.md)
 
-全員が同じ時点の `main` から作業ブランチを作成します。A・B・Cを1人ずつ担当し、[search.py](search.py) の `search_products` 内にある同じ `TODO` と直後の `raise NotImplementedError(...)` を各自の実装に置き換えます。[main.py](main.py) は共通の実行用ファイルです。
+全員が同じ時点の `main` から作業ブランチを作成します。A・B・Cを1人ずつ担当し、[search.py](search.py) の `search_products` にある `# ===== ここから編集 =====` と `# ===== ここまで編集 =====` の間に、各自の方法で処理を書きます。実装するときは、範囲内の `raise NotImplementedError(...)` の行を削除します。[main.py](main.py) は共通の実行用ファイルです。
 
 | 担当 | 商品を絞り込む方法 |
 |---|---|
