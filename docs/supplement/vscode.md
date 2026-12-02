@@ -1,6 +1,6 @@
 # 補足資料：VSCodeでの操作方法
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [当日の演習の進め方](../exercise-workflow.md)
+[目次に戻る](../../README.md#補足資料の目次) ｜ [演習で使用する参考資料](../exercise-workflow.md)
 
 > **この資料の目標**　VSCodeのソース管理とエディターを使い、作業ブランチを作成して変更をGitHubに送れるようになる。
 
@@ -106,4 +106,4 @@ GitHubが提供する **GitHub Pull Requests** 拡張機能を追加すると、
 - [VSCodeのソース管理](https://code.visualstudio.com/docs/sourcecontrol/overview)
 - [VSCodeでGitHubを使う](https://code.visualstudio.com/docs/sourcecontrol/github)
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [当日の演習の進め方](../exercise-workflow.md)
+[目次に戻る](../../README.md#補足資料の目次) ｜ [演習で使用する参考資料](../exercise-workflow.md)
