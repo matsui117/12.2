@@ -21,7 +21,7 @@
 3. Issueに紐付けた作業ブランチを作成し、担当する機能を実装する。
 4. Issueに紐付けたプルリクエスト（PR）を作成し、メンバー同士でレビューしてからマージする。
 
-[Issuesと作業ブランチ・PRを紐付ける手順](../../docs/exercise-workflow.md#7-issuesで作業を管理する)
+[演習で使用する参考資料（Issuesの参照先）](../../docs/exercise-workflow.md#操作別の参照先)
 
 ## 3. 動作確認
 

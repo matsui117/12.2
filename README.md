@@ -32,7 +32,7 @@
 Pythonの商品購入システムを題材に、PRと相互レビュー、コンフリクトの解消に取り組みます。任意の発展課題では、Issuesで進捗を管理しながらシステムを拡張します。
 
 - [当日のチーム開発演習](exercise/README.md)
-- [演習で使う操作手順（ブラウザ・VSCode）](docs/exercise-workflow.md)
+- [演習で使用する参考資料](docs/exercise-workflow.md)
 
 ## 参考資料
 
