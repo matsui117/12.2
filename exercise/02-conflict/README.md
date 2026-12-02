@@ -2,7 +2,7 @@
 
 [演習の目次に戻る](../README.md)
 
-全員が同じ時点の `main` から作業ブランチを作成します。A・B・Cを1人ずつ担当し、[search.py](search.py) の `search_products` にある `# ===== ここから編集 =====` と `# ===== ここまで編集 =====` の間に、各自の方法で処理を書きます。実装するときは、範囲内の `raise NotImplementedError(...)` の行を削除します。[main.py](main.py) は共通の実行用ファイルです。
+全員が同じ時点の `main` から作業ブランチを作成します。A・B・Cを1人ずつ担当し、[search.py](search.py) の `search_products` にある `# ===== ここから編集 =====` と `# ===== ここまで編集 =====` の間に、各自の方法で処理を書きます。実装するときは、範囲内の `raise NotImplementedError(...)` の行を削除します。[main_2.py](main_2.py) は共通の実行用ファイルです。
 
 | 担当 | 商品を絞り込む方法 |
 |---|---|
@@ -23,7 +23,7 @@
 
 ## 実行結果の例
 
-担当の実装ができたら、VSCodeのターミナルで `exercise/02-conflict` に移動し、`python main.py` を実行します。環境によっては `python3 main.py` を使います。A・B・Cのどの方法でも出力は同じです。
+担当の実装ができたら、VSCodeのターミナルで `exercise/02-conflict` に移動し、`python main_2.py` を実行します。環境によっては `python3 main_2.py` を使います。A・B・Cのどの方法でも出力は同じです。
 
 ```text
 検索: note（上限 800 円）
